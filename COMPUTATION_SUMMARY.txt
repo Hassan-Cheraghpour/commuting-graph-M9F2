@@ -1,0 +1,55 @@
+Problem 10.3/10.4 search: double cosets GL3(K) S GL3(K) in GL9(F2)  (p = 3, q = 2)
+=====================================================================================
+
+RESULT (RESULT.txt, written 2026-12-25 05:12:09 local time):  NOPAIR candidates: 0
+All three workers exited with return code 0 ("finished Fri Dec 25 05:12:09 2026 returncodes=[0, 0, 0]").
+
+Coverage check (from the checkpoint files)
+- Main case, parts A0-A5: 2^27 codes per part in 2048 chunks of 2^16, split over 3 workers
+  by chunk index mod 3. Final positions 2047 / 2048 / 2046 = last chunk of each worker + 1,
+  so every chunk of every part was processed.
+- Remaining cases, part BC: 3,720,335 items (st2_*.npy), split by index mod 3.
+  Final positions 3720334 / 3720335 / 3720333 = last item of each worker + 1, so every item was processed.
+- "tested" counts only representatives whose S is invertible (non-invertible S are skipped by design).
+
+Tested (invertible S checked for a commuting pair), no-pair cases found
+  A0  12,944,982   0        A3   5,526,758   0
+  A1   5,526,758   0        A4   4,895,920   0
+  A2   9,710,176   0        A5     237,809   0
+  main total 38,842,403     BC   1,039,557   0
+  overall 39,881,960, no-pair candidates 0
+
+Run history
+- 2026-12-24 16:20  start with driver.py (original inner test); 173,418 cases tested, all in part A0.
+- 2026-12-24 16:42  restarted with driver_fast.py (batched inner test; candidates are re-tested with the
+                    original common.has_pair before being recorded). Same checkpoints, resumed.
+- 2026-12-24 17:10-17:16  three restart attempts failed at start-up (numpy not found / interrupt); they
+                    tested nothing, and the false RESULT.txt they produced was deleted.
+- 2026-12-24 17:17:51  final start (independent of the desktop app); ran to completion.
+- Total wall time about 12 h 54 min (13 h 16 min including the earlier runs).
+
+Environment
+- Windows 11 Home, Intel Pentium Silver N5030 @ 1.10 GHz (4 cores, 3 workers), 7.8 GB RAM
+- Python 3.12.10, numpy 2.5.5, galois 0.5.1 (with numba 0.68.1, llvmlite 0.50.0)
+
+Script fingerprints (first 16 hex digits of SHA-256)
+  325D8EDF0A12B0EA driver.py       A6781EBE61962051 driver_fast.py   0542020280F42C4A fastcore.py
+  F80B6F53CB3769B0 core.py         A3F46B2F8A6B5C97 common.py        89EE6FB3D66EC940 orb.py
+  DF0A72712E7B83CB nf.py           4B3707D323C6CA70 zform.py         E263A55A62ACC548 run_all.py
+
+Independent spot-check (verify_independent.py, run 2026-12-25, output in verify_independent_output.txt)
+- Own implementation: plain Python bit arithmetic over F2 (no numpy rank code, no galois in the test);
+  V is recomputed as the centraliser of c; for each S an explicit X in V and Y in S^-1 V S are found and
+  verified directly (Xc = cX, SYS^-1 commutes with c, XY = YX, X and Y not 0 or I).
+- 20,000 uniformly random S in GL9(F2): all have a verified commuting pair.
+- 2,000 random representatives from each of A0..A5 and BC (built with the search's own S_of): all verified.
+- The 6 classes used for Z1 have stabiliser orders 3, 4, 7, 7, 8, 168, which are exactly the centraliser
+  orders of the 6 conjugacy classes of GL3(F2) (as Lang's theorem predicts); 300 random invertible Z1 were
+  all twisted-conjugate to one of the 6 representatives.
+- This is a sample check: it confirms the inner test's positive answers and the class list, but it does not
+  by itself prove that the enumeration covers every double coset.
+
+Still needed before this is used as a proof in the paper
+- Confirm mathematically that the enumeration (classes A0-A5 and BC, the stabiliser reduction, and skipping
+  non-invertible S) covers every double coset that could give distance 6.
+- Independent confirmation, e.g. re-running in GAP/Magma or on another machine, and publishing the code.

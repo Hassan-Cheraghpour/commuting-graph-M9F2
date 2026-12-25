@@ -1,0 +1,16 @@
+﻿V has F2-dimension 27; 37330 candidate X
+(1) random S in GL9(F2): 20000 checked, 0 without a verified commuting pair  (491 s)
+class (2, 2, 2, (0, 0, 1)) stabilizer order 3 kernel dim 3
+class (3, 3, 3, (0, 0, 1)) stabilizer order 7 kernel dim 3
+class (2, 1, 0, (1, 1, 1)) stabilizer order 4 kernel dim 3
+class (3, 3, 3, (1, 1, 1)) stabilizer order 7 kernel dim 3
+class (1, 0, 0, (1, 1, 1)) stabilizer order 8 kernel dim 5
+class (0, 0, 0, (1, 1, 1)) stabilizer order 168 kernel dim 9
+(2) part A0 class (2, 2, 2, (0, 0, 1)): 2000 checked, 0 without a verified pair  (571 s)
+(2) part A1 class (3, 3, 3, (0, 0, 1)): 2000 checked, 0 without a verified pair  (633 s)
+(2) part A2 class (2, 1, 0, (1, 1, 1)): 2000 checked, 0 without a verified pair  (695 s)
+(2) part A3 class (3, 3, 3, (1, 1, 1)): 2000 checked, 0 without a verified pair  (759 s)
+(2) part A4 class (1, 0, 0, (1, 1, 1)): 2000 checked, 0 without a verified pair  (823 s)
+(2) part A5 class (0, 0, 0, (1, 1, 1)): 2000 checked, 0 without a verified pair  (887 s)
+(2) part BC: 2000 checked (of 3720335 items), 0 without a verified pair  (947 s)
+(3) classes: stabiliser orders [3, 4, 7, 7, 8, 168] (GL3(F2) centralisers: [3, 4, 7, 7, 8, 168]); 300 random invertible Z1, 0 not twisted-conjugate to a listed rep  (980 s)
