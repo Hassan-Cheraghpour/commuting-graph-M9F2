@@ -28,6 +28,13 @@ Files
                         with invertible S in each case-A part; these must equal the tested counts
                         A0..A5 = 12,944,982; 5,526,758; 9,710,176; 5,526,758; 4,895,920; 237,809.
                         Output: results/burnside_A_output.txt. Needs galois; can take an hour or more.
+             verify_appendix_matrices.py  checks the claims about the ten appendix matrices S_1..S_10
+                        (data/appendix_matrices.json): S invertible; W1 = span(K^S K) 9-dimensional with
+                        all 511 nonzero elements invertible; W2 = span(K K^S) contains a singular element;
+                        nucleus dimensions 1, 3, 3; commuting rank-3 idempotents X in M_3(K), Y in M_3(K)^S.
+                        Output: results/appendix_matrices_output.txt (ALL CLAIMS VERIFIED; reproduced
+                        identically on two machines). Needs only numpy; about 15-25 minutes.
+                        Usage: python checks/verify_appendix_matrices.py data/appendix_matrices.json
              Run both from the repository root:  python checks/rotation_check.py ;  python checks/burnside_A.py
   data/      st2_*.npy, *_stage1_reps.npy   precomputed representatives for the remaining cases (part BC)
   results/   RESULT.txt, ckpt_*.json (final checkpoints), out_*.txt (NOPAIR lines; all empty),

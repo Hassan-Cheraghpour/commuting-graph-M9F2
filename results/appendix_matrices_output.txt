@@ -1,0 +1,11 @@
+S_1: invertible=True  W1 dim=9 spread set=True  W2 has singular=True  dim C(W1)=1 dim{T:TW1<=W1}=3 dim{T:W1T<=W1}=3  commuting rank-3 idempotent pairs=452 (certificate ok=True)  -> OK
+S_2: invertible=True  W1 dim=9 spread set=True  W2 has singular=True  dim C(W1)=1 dim{T:TW1<=W1}=3 dim{T:W1T<=W1}=3  commuting rank-3 idempotent pairs=484 (certificate ok=True)  -> OK
+S_3: invertible=True  W1 dim=9 spread set=True  W2 has singular=True  dim C(W1)=1 dim{T:TW1<=W1}=3 dim{T:W1T<=W1}=3  commuting rank-3 idempotent pairs=451 (certificate ok=True)  -> OK
+S_4: invertible=True  W1 dim=9 spread set=True  W2 has singular=True  dim C(W1)=1 dim{T:TW1<=W1}=3 dim{T:W1T<=W1}=3  commuting rank-3 idempotent pairs=493 (certificate ok=True)  -> OK
+S_5: invertible=True  W1 dim=9 spread set=True  W2 has singular=True  dim C(W1)=1 dim{T:TW1<=W1}=3 dim{T:W1T<=W1}=3  commuting rank-3 idempotent pairs=481 (certificate ok=True)  -> OK
+S_6: invertible=True  W1 dim=9 spread set=True  W2 has singular=True  dim C(W1)=1 dim{T:TW1<=W1}=3 dim{T:W1T<=W1}=3  commuting rank-3 idempotent pairs=444 (certificate ok=True)  -> OK
+S_7: invertible=True  W1 dim=9 spread set=True  W2 has singular=True  dim C(W1)=1 dim{T:TW1<=W1}=3 dim{T:W1T<=W1}=3  commuting rank-3 idempotent pairs=452 (certificate ok=True)  -> OK
+S_8: invertible=True  W1 dim=9 spread set=True  W2 has singular=True  dim C(W1)=1 dim{T:TW1<=W1}=3 dim{T:W1T<=W1}=3  commuting rank-3 idempotent pairs=443 (certificate ok=True)  -> OK
+S_9: invertible=True  W1 dim=9 spread set=True  W2 has singular=True  dim C(W1)=1 dim{T:TW1<=W1}=3 dim{T:W1T<=W1}=3  commuting rank-3 idempotent pairs=471 (certificate ok=True)  -> OK
+S_10: invertible=True  W1 dim=9 spread set=True  W2 has singular=True  dim C(W1)=1 dim{T:TW1<=W1}=3 dim{T:W1T<=W1}=3  commuting rank-3 idempotent pairs=466 (certificate ok=True)  -> OK
+ALL CLAIMS VERIFIED
