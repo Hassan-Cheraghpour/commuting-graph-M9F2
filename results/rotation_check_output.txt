@@ -1,0 +1,5 @@
+﻿B_None stage1 reps == stage2 files: True
+C_0 stage1 reps == stage2 files: True
+C_1 stage1 reps == stage2 files: True
+C_2 stage1 reps == stage2 files: True
+right consistent T for 40 S: True  T over F2: True  T normalizes K: True

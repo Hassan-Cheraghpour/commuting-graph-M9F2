@@ -20,6 +20,15 @@ Files
              fastcore.py batched inner test used by driver_fast.py (fallback to common.has_pair)
              run_all.py launches all parts on several cores;  status.py  progress count
              verify_independent.py  independent pure-Python spot-check with explicit witnesses
+  checks/    rotation_check.py  checks that the stage-1 representatives of cases B and C coincide with the
+                        stage-2 data files, and that the cyclic rotation (Z0,Z1,Z2) -> (Z2^s,Z0^s,Z1^s)
+                        equals right multiplication S -> ST by a fixed T in GL9(F2) normalizing K.
+                        Output: results/rotation_check_output.txt (all True). Runs in seconds.
+             burnside_A.py      recomputes, by Burnside's lemma over the stabilisers, the number of orbits
+                        with invertible S in each case-A part; these must equal the tested counts
+                        A0..A5 = 12,944,982; 5,526,758; 9,710,176; 5,526,758; 4,895,920; 237,809.
+                        Output: results/burnside_A_output.txt. Needs galois; can take an hour or more.
+             Run both from the repository root:  python checks/rotation_check.py ;  python checks/burnside_A.py
   data/      st2_*.npy, *_stage1_reps.npy   precomputed representatives for the remaining cases (part BC)
   results/   RESULT.txt, ckpt_*.json (final checkpoints), out_*.txt (NOPAIR lines; all empty),
              progress.log (full run log), verify_independent_output.txt
