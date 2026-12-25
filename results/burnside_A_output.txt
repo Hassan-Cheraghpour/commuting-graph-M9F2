@@ -1,0 +1,12 @@
+﻿class (2, 2, 2, (0, 0, 1)) stabilizer order 3 kernel dim 3
+class (3, 3, 3, (0, 0, 1)) stabilizer order 7 kernel dim 3
+class (2, 1, 0, (1, 1, 1)) stabilizer order 4 kernel dim 3
+class (3, 3, 3, (1, 1, 1)) stabilizer order 7 kernel dim 3
+class (1, 0, 0, (1, 1, 1)) stabilizer order 8 kernel dim 5
+class (0, 0, 0, (1, 1, 1)) stabilizer order 168 kernel dim 9
+A0 stab 3 Burnside orbits with invertible S = 12944982.0  (380 s)
+A1 stab 7 Burnside orbits with invertible S = 5526758.0  (370 s)
+A2 stab 4 Burnside orbits with invertible S = 9710176.0  (427 s)
+A3 stab 7 Burnside orbits with invertible S = 5526758.0  (524 s)
+A4 stab 8 Burnside orbits with invertible S = 4895920.0  (426 s)
+A5 stab 168 Burnside orbits with invertible S = 237809.0  (443 s)

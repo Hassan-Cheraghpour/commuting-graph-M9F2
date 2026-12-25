@@ -1,4 +1,4 @@
-Supplementary material: computer verification for M_9(F_2)  (p = 3, q = 2)
+﻿Supplementary material: computer verification for M_9(F_2)  (p = 3, q = 2)
 ==========================================================================
 
 Claim checked
@@ -27,7 +27,7 @@ Files
              burnside_A.py      recomputes, by Burnside's lemma over the stabilisers, the number of orbits
                         with invertible S in each case-A part; these must equal the tested counts
                         A0..A5 = 12,944,982; 5,526,758; 9,710,176; 5,526,758; 4,895,920; 237,809.
-                        Output: results/burnside_A_output.txt. Needs galois; can take an hour or more.
+                        Output: results/burnside_A_output.txt (all six equal the tested counts). Needs galois; about 45 minutes.
              verify_appendix_matrices.py  checks the claims about the ten appendix matrices S_1..S_10
                         (data/appendix_matrices.json): S invertible; W1 = span(K^S K) 9-dimensional with
                         all 511 nonzero elements invertible; W2 = span(K K^S) contains a singular element;
